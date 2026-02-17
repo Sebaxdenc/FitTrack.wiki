@@ -4,7 +4,6 @@
 > **Team:** FitTrack  
 > **Semester:** 2026-1  
 > **Repository:** https://github.com/Sebaxdenc/FitTrack  
-> **Last update:** [YYYY-MM-DD]
 
 ---
 
