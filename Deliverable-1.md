@@ -84,8 +84,6 @@ Main system functions include:
 | FR21 | Sports implement recommendations | The system shall display suggested sports equipment. | Low |
 | FR22 | Daily balance summary | The system shall show consumed vs burned calories summary. | Medium |
 
-> ✅ Keep at least **20 FRs**. You can keep FR01–FR20 if you want exactly 20.
-
 ---
 
 ### 3.2 Usability requirements
