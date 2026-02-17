@@ -1,0 +1,199 @@
+# FitTrack — Software Requirements Specification (SRS)
+
+> **Course:** ST0251  
+> **Team:** FitTrack  
+> **Semester:** 2026-1  
+> **Repository:** https://github.com/Sebaxdenc/FitTrack  
+> **Last update:** [YYYY-MM-DD]
+
+---
+
+## 1. Introduction
+
+### 1.1 Product perspective
+FitTrack is a software system focused on fitness and nutrition tracking.  
+It allows users to register workouts, configure routines, and monitor daily food intake with nutritional information.
+
+**System interfaces**
+- **User interface:** Mobile/Web screens for login, routines, workout logs, meals, profile, rankings.
+- **System/software interface:** Backend API and database.
+- **Hardware interface:** Smartphone or web browser device.
+- **Communication interface:** HTTPS internet connection.
+- **Operational environment:** [e.g., Android/Web browser + backend server].
+- **Memory/storage constraints:** [if any].
+- **Design constraints:** [if any].
+
+### 1.2 Product functions
+Main system functions include:
+- User authentication and profile management.
+- Workout routine creation and management.
+- Exercise filtering and workout session logging.
+- Daily meal registration and nutritional tracking.
+- Daily calorie-burn goals and progress tracking.
+- Community features (public routines/diets and rankings).
+
+### 1.3 User characteristics
+- Users with basic to intermediate digital skills.
+- People interested in fitness progress and nutrition monitoring.
+- Users requiring intuitive and fast mobile interactions.
+
+### 1.4 Limitations
+- Initial version focused on MVP scope.
+- Nutritional data catalog may start with predefined meals.
+- Some social/recommendation features may be iterative.
+- Internet connection required for synchronized data and community features.
+
+---
+
+## 2. References
+
+- Course Deliverable 1 instructions (ST0251-2026-1).
+- ISO/IEC/IEEE 29148:2011 (requirements engineering structure).
+- FitTrack repository and project board.
+- Team backlog, domain model, and class artifacts.
+
+---
+
+## 3. Specific requirements
+
+### 3.1 Functional requirements
+
+> Format: **FR-ID | Name | Description | Priority**
+
+| ID | Name | Description | Priority |
+|---|---|---|---|
+| FR01 | User registration | The system shall allow users to create an account with name, email, and password. | High |
+| FR02 | User login | The system shall allow registered users to log in securely. | High |
+| FR03 | Profile view | The system shall allow users to view their profile data and progress. | Medium |
+| FR04 | Edit profile | The system shall allow users to update profile information. | Medium |
+| FR05 | Create routine | The system shall allow users to create workout routines. | High |
+| FR06 | Add exercises to routine | The system shall allow users to add exercises to routines. | High |
+| FR07 | Routine parameters | The system shall allow users to define sets/reps/rest per exercise. | High |
+| FR08 | List routines | The system shall display user-created routines. | High |
+| FR09 | Filter exercises | The system shall filter exercises by muscle group/type. | High |
+| FR10 | Start workout session | The system shall allow users to start a workout from a routine. | High |
+| FR11 | Log performed sets | The system shall record reps/weight/rest for performed sets. | High |
+| FR12 | End workout session | The system shall allow users to finish and save a workout session. | High |
+| FR13 | Workout history | The system shall display workout history by date. | High |
+| FR14 | Predefined meals | The system shall display predefined meals with calories and carbs. | High |
+| FR15 | Register daily meals | The system shall allow users to register consumed meals per day. | High |
+| FR16 | Daily calories consumed | The system shall calculate total daily consumed calories. | High |
+| FR17 | Daily burn goal | The system shall allow users to define daily calorie-burn goals. | High |
+| FR18 | Goal progress | The system shall display progress toward daily burn goal. | High |
+| FR19 | Public routines/diets | The system shall allow users to view public routines/diets from others. | Medium |
+| FR20 | Rankings | The system shall display top-rated exercises and meals. | Medium |
+| FR21 | Sports implement recommendations | The system shall display suggested sports equipment. | Low |
+| FR22 | Daily balance summary | The system shall show consumed vs burned calories summary. | Medium |
+
+> ✅ Keep at least **20 FRs**. You can keep FR01–FR20 if you want exactly 20.
+
+---
+
+### 3.2 Usability requirements
+
+| ID | Requirement |
+|---|---|
+| UR01 | The system should allow users to log a meal in no more than 3 interactions. |
+| UR02 | Main navigation responses should be under 2 seconds in normal network conditions. |
+| UR03 | UI components shall be visually consistent across core modules. |
+| UR04 | Input validation messages shall be clear and actionable. |
+| UR05 | A new user shall create a first routine in under 5 minutes without external help. |
+
+---
+
+### 3.3 Logical database requirements
+
+| ID | Requirement |
+|---|---|
+| DR01 | The logical model shall include User, Profile, Exercise, Routine, RoutineExercise, WorkoutSession, WorkoutSet, Meal, MealLog, DailyGoal entities. |
+| DR02 | The model shall enforce 1:N relationship between User and Routine. |
+| DR03 | The model shall enforce N:M relationship between Routine and Exercise via RoutineExercise. |
+| DR04 | Referential integrity must be enforced through foreign keys. |
+| DR05 | The database shall preserve historical workout and meal logs per user. |
+
+---
+
+### 3.4 Constraints
+
+| ID | Constraint |
+|---|---|
+| CO01 | Development and evidence must be maintained in GitHub repository and Wiki. |
+| CO02 | The first delivery must prioritize MVP scope. |
+| CO03 | User credentials must not be stored in plain text. |
+| CO04 | The system must support standard mobile/web usage environment. |
+| CO05 | Requirements must remain traceable through unique IDs (FR, UR, DR, CO). |
+
+---
+
+## 4. Video
+
+### 4.1 Video link
+- **YouTube/Drive link:** [PASTE LINK HERE]
+
+### 4.2 Video checklist
+- [ ] Team/project name included  
+- [ ] Problem/opportunity/need explained  
+- [ ] Team members introduced  
+- [ ] Proposed solution and value proposition explained  
+- [ ] Top 12 functional requirements presented (prioritized)  
+- [ ] Duration between 5–7 minutes  
+- [ ] All members appear in video
+
+---
+
+## 5. Project Management
+
+### 5.1 Top 10 requirements in GitHub Project
+- Link to board: [PASTE LINK]
+- Evidence/screenshots: [optional]
+
+### 5.2 Weekly meetings
+
+#### Week [N]
+- **Member 1**
+  - Last week: [...]
+  - This week: [...]
+  - Blockers: [...]
+
+- **Member 2**
+  - Last week: [...]
+  - This week: [...]
+  - Blockers: [...]
+
+- **Member 3**
+  - Last week: [...]
+  - This week: [...]
+  - Blockers: [...]
+
+- **Member 4**
+  - Last week: [...]
+  - This week: [...]
+  - Blockers: [...]
+
+- **Member 5**
+  - Last week: [...]
+  - This week: [...]
+  - Blockers: [...]
+
+### 5.3 Retrospective
+
+#### Continue
+- [What we should keep doing]
+
+#### Start
+- [What we should start doing]
+
+#### Stop
+- [What we should stop doing]
+
+### 5.4 Class assignments
+- [Assignment 1 link/evidence]
+- [Assignment 2 link/evidence]
+- [Assignment 3 link/evidence]
+
+---
+
+## 6. Annexes (optional)
+- Domain model image/link.
+- Backlog snapshot.
+- Prioritization matrix (Top 12 FR).
