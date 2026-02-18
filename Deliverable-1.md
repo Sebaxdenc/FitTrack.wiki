@@ -121,30 +121,13 @@ Main system functions include:
 | CO05 | Requirements must remain traceable through unique IDs (FR, UR, DR, CO). |
 
 ---
+## 4. Project Management
 
-## 4. Video
-
-### 4.1 Video link
-- **YouTube/Drive link:** [PASTE LINK HERE]
-
-### 4.2 Video checklist
-- [ ] Team/project name included  
-- [ ] Problem/opportunity/need explained  
-- [ ] Team members introduced  
-- [ ] Proposed solution and value proposition explained  
-- [ ] Top 12 functional requirements presented (prioritized)  
-- [ ] Duration between 5–7 minutes  
-- [ ] All members appear in video
-
----
-
-## 5. Project Management
-
-### 5.1 Top 10 requirements in GitHub Project
+### 4.1 Top 10 requirements in GitHub Project
 - Link to board: [PASTE LINK]
 - Evidence/screenshots: [optional]
 
-### 5.2 Weekly meetings
+### 4.2 Weekly meetings
 
 #### Week [N]
 - **Member 1**
@@ -172,7 +155,7 @@ Main system functions include:
   - This week: [...]
   - Blockers: [...]
 
-### 5.3 Retrospective
+### 4.3 Retrospective
 
 #### Continue
 - [What we should keep doing]
@@ -183,14 +166,10 @@ Main system functions include:
 #### Stop
 - [What we should stop doing]
 
-### 5.4 Class assignments
+### 4.4 Class assignments
 - [Assignment 1 link/evidence]
 - [Assignment 2 link/evidence]
 - [Assignment 3 link/evidence]
 
 ---
 
-## 6. Annexes (optional)
-- Domain model image/link.
-- Backlog snapshot.
-- Prioritization matrix (Top 12 FR).
