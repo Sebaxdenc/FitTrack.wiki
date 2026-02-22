@@ -127,41 +127,41 @@ Main system functions include:
 ### 4.2 Weekly meetings
 
 #### Week [N]
-- **Member 1**
+- **HELLEN YANES DORIA**
   - Last week: [...]
   - This week: [...]
   - Blockers: [...]
 
-- **Member 2**
+- **ISABELLA BEJARANO LOPEZ**
   - Last week: [...]
   - This week: [...]
   - Blockers: [...]
 
-- **Member 3**
+- **SAMUEL MADRID OSSA**
   - Last week: [...]
   - This week: [...]
   - Blockers: [...]
 
-- **Member 4**
+- **SEBASTIAN ANDRES MEDINA CABEZAS**
   - Last week: [...]
   - This week: [...]
   - Blockers: [...]
 
-- **Member 5**
-  - Last week: [...]
-  - This week: [...]
-  - Blockers: [...]
+- **JEERONIMO GOMEZ ALZATE**
+  - Last week: Last week, I defined the requirements and certain concepts of the application. 
+  - This week: This week, I am dividing up the requirements for delivery and developing several of them, also reviewing them. 
+  - Blockers: I didn't have anything that blocked my path, so to speak, but I did have difficulty getting started with the database functionalities.
 
 ### 4.3 Retrospective
 
 #### Continue
-- [What we should keep doing]
+- Let's continue with the group brainstorming sessions and planning before doing anything. 
 
 #### Start
-- [What we should start doing]
+- We should start giving the code real shape and brainstorming ideas within the team for possible improvements to our idea.
 
 #### Stop
-- [What we should stop doing]
+- Let's stop with the practice of only having 10-minute meetings because we leave many issues unaddressed and to delve deeper into the project.
 
 ### 4.4 Class assignments
 - [Assignment 1 link/evidence]
