@@ -46,10 +46,7 @@ Main system functions include:
 
 ## 2. References
 
-- Course Deliverable 1 instructions (ST0251-2026-1).
-- ISO/IEC/IEEE 29148:2011 (requirements engineering structure).
-- FitTrack repository and project board.
-- Team backlog, domain model, and class artifacts.
+-
 
 ---
 
