@@ -164,7 +164,7 @@ Main system functions include:
 - Let's stop with the practice of only having 10-minute meetings because we leave many issues unaddressed and to delve deeper into the project.
 
 ### 4.4 Class assignments
-- [Assignment 1 link/evidence]
+- https://github.com/[Horizonte4/taller1-PI1-2026-1
 - [Assignment 2 link/evidence]
 - [Assignment 3 link/evidence]
 
