@@ -1,39 +1,39 @@
-# Mockups FiTtrack 
-En esta sección se presentan los mockups de FitTrack, los cuales permiten visualizar la estructura de la aplicación, su navegación principal y la forma en que el usuario interactúa con las funcionalidades clave. El diseño prioriza la simplicidad, la claridad visual y la facilidad de uso para usuarios con y sin experiencia previa en aplicaciones de fitness.
+# FitTrack Mockups
+In this section, the FitTrack mockups are presented. They allow visualization of the application’s structure, its main navigation, and how users interact with its key features. The design prioritizes simplicity, visual clarity, and ease of use for both experienced fitness app users and those with no prior experience.
 
-## Inicio 
-La pantalla de inicio funciona como un panel principal donde el usuario puede visualizar de forma rápida la información más importante del día.
-Incluye la fecha y hora, la comida correspondiente al momento del día y la rutina de entrenamiento asignada, permitiendo al usuario tener una visión general de su progreso diario sin necesidad de navegar por varias secciones.
-Esta pantalla está diseñada para facilitar el acceso inmediato a las funciones principales de la aplicación.
+## Home
+The home screen functions as a main dashboard where users can quickly view the most important information of the day.
+It includes the date and time, the meal corresponding to that moment of the day, and the assigned workout routine, allowing users to have an overview of their daily progress without needing to navigate through multiple sections.
+This screen is designed to provide immediate access to the main features of the application.
 
 <img width="447" height="870" alt="Inicio" src="https://github.com/user-attachments/assets/0691ef32-d541-4bb9-9461-48bd2cc0e209" />
 
-## Dieta 
-En la sección de dieta, el usuario puede gestionar su alimentación de manera sencilla.
-La interfaz permite elegir planes nutricionales sugeridos según el objetivo del usuario o registrar comidas manualmente, mostrando la información de forma clara y visual.
+## Diet
+In the Diet section, users can easily manage their nutrition.
+The interface allows users to choose suggested meal plans based on their goals or manually log their meals, displaying the information in a clear and visual way.
 
 <img width="445" height="871" alt="Dieta" src="https://github.com/user-attachments/assets/ad21abb2-816a-4e96-80dd-073a3a570da9" />
 
-## Rutinas
-Esta pantalla presenta las rutinas de entrenamiento organizadas por día y grupo muscular.
-Cada rutina muestra los ejercicios correspondientes, junto con el número de series y repeticiones, permitiendo al usuario seguir su plan de entrenamiento de forma estructurada.
-Además, el diseño facilita tanto el uso de rutinas predeterminadas como la posibilidad de adaptarlas según las necesidades del usuario.
+## Workouts
+This screen presents the training routines organized by day and muscle group.
+Each routine displays the corresponding exercises along with the number of sets and repetitions, allowing users to follow their workout plan in a structured way.
+Additionally, the design supports both the use of predefined routines and the possibility of customizing them according to the user’s needs.
 
 <img width="447" height="870" alt="Rutinas" src="https://github.com/user-attachments/assets/19921f29-f0fd-4c73-a24a-e3c54169865a" />
 
-## Tienda 
-La sección de tienda integra productos relacionados con el fitness, como accesorios o suplementos, presentados de manera visual y organizada.
-Esta pantalla mantiene coherencia con la estética general de la aplicación, evitando sobrecargar al usuario y ofreciendo una experiencia de navegación clara.
+## Store 
+The Store section features fitness-related products, such as accessories and supplements, presented in a visual and organized way.
+This screen maintains consistency with the overall aesthetic of the application, avoiding visual overload and providing a clear and smooth browsing experience.
 
 <img width="445" height="870" alt="Tienda" src="https://github.com/user-attachments/assets/d3995df5-d24f-460f-bb49-1a00ebeb4c4e" />
 
 ## Social 
-En la sección social, los usuarios pueden compartir avances, entrenamientos o mensajes motivacionales.
-Esta funcionalidad busca reforzar la constancia y la motivación, permitiendo que el progreso no sea solo individual, sino también compartido dentro de una comunidad.
+In the Social section, users can share their progress, workouts, or motivational messages.
+This feature aims to strengthen consistency and motivation, allowing progress to be not only individual but also shared within a community.
 
 <img width="445" height="870" alt="Social" src="https://github.com/user-attachments/assets/b1f3cb5c-7cbf-4570-bbb1-3c0a011738f8" />
 
-## Perfil 
-La pantalla de perfil permite al usuario gestionar su información personal, revisar configuraciones y controlar su cuenta dentro de la aplicación.
+## Profile 
+The Profile screen allows users to manage their personal information, review settings, and control their account within the application.
 
 <img width="444" height="872" alt="Perfil " src="https://github.com/user-attachments/assets/e68ee2f8-6022-4121-870a-8a6c8adfdbd7" />
