@@ -121,8 +121,8 @@ Main system functions include:
 ## 4. Project Management
 
 ### 4.1 Top 10 requirements in GitHub Project
-- Link to board: [PASTE LINK]
-- Evidence/screenshots: [optional]
+- Link to board: [Board](https://github.com/users/Sebaxdenc/projects/3)
+- Evidence/screenshots: <img width="1918" height="900" alt="image" src="https://github.com/user-attachments/assets/a590404c-d147-4320-ba3c-def907ac3fb1" />
 
 ### 4.2 Weekly meetings
 
@@ -138,9 +138,9 @@ Main system functions include:
   - Blockers: [...]
 
 - **SAMUEL MADRID OSSA**
-  - Last week: [...]
-  - This week: [...]
-  - Blockers: [...]
+  - Last week: I created the initial tasks to start designing the product.
+  - This week: We discussed as a team how the database models should be structured.
+  - Blockers: Limited time availability for the project and lack of knowledge about design patterns for collaborative development in Django.
 
 - **SEBASTIAN ANDRES MEDINA CABEZAS**
   - Last week: [...]
