@@ -128,9 +128,9 @@ Main system functions include:
 
 #### Week [N]
 - **HELLEN YANES DORIA**
-  - Last week: [...]
-  - This week: [...]
-  - Blockers: [...]
+  - Last week: Based on the designed mockup, I developed it in Figma to visualize how the application screens would look. Additionally, I participated in team meetings to discuss the project delivery and completed my assigned part of the project video.
+  - This week: 
+  - Blockers: Limited time availability to work on the project.
 
 - **ISABELLA BEJARANO LOPEZ**
   - Last week: [...]
