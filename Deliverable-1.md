@@ -133,9 +133,10 @@ Main system functions include:
   - Blockers: Limited time availability to work on the project.
 
 - **ISABELLA BEJARANO LOPEZ**
-  -Last week: [the last week i was designed the main page of the project,also generating ideas for the other designs that of the other pages. i was also editing and planning the script for the presentation video of the app]
-  - This week: [this week we are going to start designing the project database of the data that we are goning to store and also making the designs of the other pages ]
-  - Blockers: [we has not defined which environmental indicators will be tracked (water,co2)]
+
+  -Last week: the last week i was designed the main page of the project,also generating ideas for the other designs that of the other pages. i was also editing and planning the script for the presentation video of the app
+  - This week: this week we are going to start designing the project database of the data that we are goning to store and also making the designs of the other pages 
+  - Blockers: we has not defined which environmental indicators will be tracked (water,co2)
 - **SAMUEL MADRID OSSA**
   - Last week: I created the initial tasks to start designing the product.
   - This week: We discussed as a team how the database models should be structured.
