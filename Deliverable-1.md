@@ -143,9 +143,9 @@ Main system functions include:
   - Blockers: Limited time availability for the project and lack of knowledge about design patterns for collaborative development in Django.
 
 - **SEBASTIAN ANDRES MEDINA CABEZAS**
-  - Last week: [...]
-  - This week: [...]
-  - Blockers: [...]
+  - Last week: I worked on defining the core User Stories and refining the product backlog for our fitness application. I also helped establish the overall system architecture.
+  - This week: I am focusing on the backend setup. I am configuring the local development environment (Python, pip, and system paths) and structuring the deployment architecture.
+  - Blockers: I faced some minor technical difficulties setting up the system environment variables for the backend tools, but I am currently resolving them to ensure a smooth development workflow.
 
 - **JEERONIMO GOMEZ ALZATE**
   - Last week: Last week, I defined the requirements and certain concepts of the application. 
