@@ -1,6 +1,7 @@
 ## Diagrama de dominio
 
-<img width="2161" height="1000" alt="DiagramaDominio(1)" src="https://github.com/user-attachments/assets/10a5681c-6c73-4d2d-ad3d-5a8b2aa43395"/>
+
+<img width="2118" height="1000" alt="DiagramaDominio1" src="https://github.com/user-attachments/assets/562abaeb-8b7d-4093-b928-a0c2b6984016"/>
 
 ## Diagrama de despliegue
 
