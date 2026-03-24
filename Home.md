@@ -9,6 +9,10 @@
 
 ## 1. Introduction
 
+FitTrack es una aplicación móvil diseñada para democratizar el bienestar integral, unificando la gestión de la actividad física y la nutrición en una sola plataforma. El propósito de este sistema es eliminar la fragmentación entre el ejercicio y la dieta, proporcionando a los usuarios herramientas interactivas para el seguimiento de rutinas, control de ingesta calórica, descubrimiento de planes comunitarios y adquisición guiada de implementos deportivos.
+
+
+
 ### 1.1 Product perspective
 FitTrack is a software system focused on fitness and nutrition tracking.  
 It allows users to register workouts, configure routines, and monitor daily food intake with nutritional information.
