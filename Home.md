@@ -9,24 +9,23 @@
 
 ## 1. Introduction
 
-FitTrack es una aplicación móvil diseñada para democratizar el bienestar integral, unificando la gestión de la actividad física y la nutrición en una sola plataforma. El propósito de este sistema es eliminar la fragmentación entre el ejercicio y la dieta, proporcionando a los usuarios herramientas interactivas para el seguimiento de rutinas, control de ingesta calórica, descubrimiento de planes comunitarios y adquisición guiada de implementos deportivos.
-
-
+FitTrack is a mobile application designed to democratize holistic wellness, unifying physical activity management and nutrition into a single platform. The purpose of this system is to eliminate the fragmentation between exercise and diet by providing users with interactive tools for routine tracking, caloric intake control, community plan discovery, and the guided acquisition of sports equipment.
 
 ### 1.1 Product perspective
-FitTrack is a software system focused on fitness and nutrition tracking.  
-It allows users to register workouts, configure routines, and monitor daily food intake with nutritional information.
+FitTrack is conceived as an independent and self-contained system from the end-user's perspective, but it operates under a distributed model. It is not a module dependent on a larger corporate system, but rather a comprehensive product that interacts with external and internal components structured as follows:
+- User Interfaces: The primary interaction occurs through a native mobile application (Android/iOS), designed to be intuitive and allow for quick, real-time activity logging, whether at a gym or at home.
+- Hardware Interfaces: The product does not require its own specialized hardware. It strictly relies on the standard resources of the user's mobile device (touch screen, internet connection, and local cache storage).
+- Software and Communication Interfaces: FitTrack connects via the internet (using HTTP/HTTPS requests) to a centralized server. Additionally, the system includes controlled exit points, such as redirects to external e-commerce platforms for purchasing recommended sports equipment.
+- Data Management: Information does not reside permanently on the user's phone. The product relies on a centralized cloud database that ensures the persistence, integrity, and availability of the user's medical-sports history and community credentials.
 
-**System interfaces**
-- **User interface:** Mobile/Web screens for login, routines, workout logs, meals, profile, rankings.
-- **System/software interface:** Backend API and database.
-- **Hardware interface:** Smartphone or web browser device.
-- **Communication interface:** HTTPS internet connection.
-- **Operational environment:** [e.g., Android/Web browser + backend server].
-- **Memory/storage constraints:** [if any].
-- **Design constraints:** [if any].
+### 1.2 System Context
 
-### 1.2 Product functions
+FitTrack's operating environment is based on a three-tier Client-Server architecture, ensuring security, scalability, and separation of concerns. The system context is defined by the interaction of the following nodes:
+- Presentation Layer (Frontend / Client): Developed using cross-platform mobile technologies (React Native). This layer is responsible for rendering the graphical interface, capturing user inputs (such as logging meals or finishing routines), and consuming the system's API.
+- Business Logic Layer (Backend / Server): Acts as the brain of the system. It exposes a RESTful API (built on Django REST Framework) that processes all client requests. This layer relies on a web server and an application server (such as Nginx and Gunicorn) to route traffic, manage multiple simultaneous user sessions, authenticate profiles, and execute filtering algorithms (e.g., searching for routines by body type or sport).
+- Data Persistence Layer: A relational database management system (PostgreSQL) that structurally stores user profiles, the default food catalog, training plans, and energy balance metrics.
+
+### 1.3 Product functions
 Main system functions include:
 - User authentication and profile management.
 - Workout routine creation and management.
@@ -35,12 +34,12 @@ Main system functions include:
 - Daily calorie-burn goals and progress tracking.
 - Community features (public routines/diets and rankings).
 
-### 1.3 User characteristics
+### 1.4 User characteristics
 - Users with basic to intermediate digital skills.
 - People interested in fitness progress and nutrition monitoring.
 - Users requiring intuitive and fast mobile interactions.
 
-### 1.4 Limitations
+### 1.5 Limitations
 - Initial version focused on MVP scope.
 - Nutritional data catalog may start with predefined meals.
 - Some social/recommendation features may be iterative.
@@ -50,7 +49,23 @@ Main system functions include:
 
 ## 2. References
 
--
+- Apple Inc. (2026). Human interface guidelines. Apple Developer. https://developer.apple.com/design/human-interface-guidelines/
+
+- Django Software Foundation. (2026). Django documentation. https://docs.djangoproject.com/
+
+- Google. (2026). Guide to app architecture. Android Developers Documentation. https://developer.android.com/topic/architecture
+
+- Greenfeld, D. R., & Roy, A. (2020). Two scoops of Django 3.x: Best practices for the Django web framework. Two Scoops Press.
+
+- Kleppmann, M. (2017). Designing data-intensive applications: The big ideas behind reliable, scalable, and maintainable systems. O'Reilly Media.
+
+- Martin, R. C. (2018). Clean architecture: A craftsman's guide to software structure and design. Prentice Hall.
+
+- Payne, R. (2019). Beginning app development with Flutter: Create cross-platform mobile apps. Apress.
+
+- Richards, M., & Ford, N. (2020). Fundamentals of software architecture: An engineering approach. O'Reilly Media.
+
+- Vincent, W. S. (2022). Django for APIs: Build web APIs with Python and Django. Learndjango.com.
 
 ---
 
