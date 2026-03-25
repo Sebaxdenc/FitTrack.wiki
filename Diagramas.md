@@ -5,7 +5,8 @@
 
 ## Diagrama de despliegue
 
-![despliegue](https://github.com/Sebaxdenc/FitTrack/blob/main/imgs/despliegue.png)
+<img width="1046" height="341" alt="diagramaDesplieguepng" src="https://github.com/user-attachments/assets/38ff7b3d-5f3c-4da7-8f6c-f6c1c377997e" />
+
 
 ## Vision board
 
