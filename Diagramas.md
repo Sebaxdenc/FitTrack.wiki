@@ -1,4 +1,4 @@
-## Diagrama de dominio
+## Diagrama de modelo
 
 <img width="2148" height="1000" alt="DiagramaDominio4" src="https://github.com/user-attachments/assets/8a15a9e4-8f86-42dd-af51-0113355e0e66" />
 
