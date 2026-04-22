@@ -1,57 +1,57 @@
-# 1. Architecture & Data 
-## 1.1. Deployment Diagram 
+## 1. Architecture & Data 
+### 1.1. Deployment Diagram 
 [Improve your Deployment Diagram by considering the requirements of this sprint. This diagram 
 illustrates the integration of various system elements, including software, hardware, and networks, to 
 achieve the necessary functionality. Use draw.io, GenMyModel (or similar), ensuring strict adherence to 
 the graphical notation standards of UML. For each node, detail the technologies to be used, including 
 names and, if applicable, versions of those technologies. Indicate explicitly (with text or in the diagram 
 itself) what changes were made (if any). 
-## 1.2. Component Diagram  
+### 1.2. Component Diagram  
 [Improve your Component Diagram by considering the requirements of this sprint. This diagram depicts 
 the software modules and their dependency relationships. Enhance the diagram by including a general 
 architectural overview and providing descriptions for each module. Develop this diagram using draw.io, 
 GenMyModel (or similar) while adhering to the graphical notation rules of UML. Indicate explicitly (with 
 text or in the diagram itself) what changes were made (if any). 
-## 1.3. Data Model 
+### 1.3. Data Model 
 [Improve your Relational Database Model (RDS). This diagram should be designed using 
 GenMyModel and adhere to the graphical notation rules for RDSs. Indicate explicitly (with text or in 
 the diagram itself) what changes were made (if any).
-# 2. Corporate Image 
+## 2. Corporate Image 
 [Present the elements that determine the identity of your brand (project). Submit the Logo (it can be an 
 isotype, logotype, logo, etc.), the Slogan, and the color palette. Add screenshots of the main interfaces of 
 the product in which it is evident that the elements of your brand identity are already integrated]. 
-# 3. Repository 
+## 3. Repository 
 [Update the GitHub repository with commits from each team member. Ensure that each commit includes 
 descriptive and clear comments. 
 In the requirements.txt file, list all required libraries that need to be installed before executing the 
 program  
 In the README file, include instructions for running the program, along with any necessary commands 
 and their respective parameters.] 
-# 4. Usability & User Experience Acceptance Test 
+## 4. Usability & User Experience Acceptance Test 
 [Design and execution of an acceptance test to evaluate the usability and user experience of the system. 
 The deliverable must include both the test design and the results obtained from applying the test to at least 
 two end users.] 
-## 4.1 System Information 
+### 4.1 System Information 
 ● System Name: [Project Name] 
 ● Version: [e.g., MVP v1.0] 
-## 4.2 General Objective of the Test 
+### 4.2 General Objective of the Test 
 Define the main purpose of the usability test. This should focus on evaluating how effectively, efficiently, 
 and satisfactorily users can interact with the system to accomplish key tasks. 
-## 4.3 Scope of Evaluation 
+### 4.3 Scope of Evaluation 
 ● Functionalities / Modules to Evaluate: 
 List the main modules or features that will be tested (e.g., login, dashboard, core workflows, data 
 entry, navigation). 
 ● Out of Scope Functionalities: 
 Clearly specify which parts of the system will NOT be evaluated in this test (e.g., admin panel, 
 future features, external integrations).
-## 4.4 Input and Output Criteria 
+### 4.4 Input and Output Criteria 
 ● Input Criteria: 
 Define the data, conditions, or prerequisites required to execute the test (e.g., test accounts, 
 predefined tasks, devices used, internet connection). 
 ● Output Criteria: 
 Define the expected outcomes (e.g., successful task completion, time thresholds, user satisfaction 
 levels, error rates). 
-## 4.5 User Profile Definition 
+### 4.5 User Profile Definition 
 ● Type of User to Evaluate: 
 Define the target user (e.g., end-user, administrator, guest). 
 ● Relevant User Characteristics: 
@@ -59,46 +59,46 @@ Age range
 Technical skills level 
 Experience with similar systems 
 Context of use (mobile, desktop, environment) 
-## 4.6 Success Metrics 
+### 4.6 Success Metrics 
 Define measurable criteria to determine whether the system meets usability expectations. Examples: 
 ● Task completion rate (%) 
 ● Time on task (seconds/minutes) 
 ● Error rate 
 ● User satisfaction score 
-## 4.7 Usability Indicators 
+### 4.7 Usability Indicators 
 Include indicators such as: 
 ● Learnability 
 ● Efficiency 
 ● Error prevention and recovery 
 ● Memorability 
 ● User satisfaction 
-## 4.8 Scales and Instruments 
+### 4.8 Scales and Instruments 
 Specify the tools used to measure usability, for example: 
 ● Likert scale (1–5) for satisfaction 
 ● System Usability Scale (SUS) 
 ● Custom questionnaire 
 ● Observation checklist 
-## 4.9 Test Procedure Description 
+### 4.9 Test Procedure Description 
 Describe step-by-step how the test will be conducted: 
 1. Introduction and briefing to the user 
 2. Explanation of tasks 
 3. Execution of tasks by the user 
 4. Observation and data collection 
 5. Post-test questionnaire/interview 
-## 4.10 Evaluator Role 
+### 4.10 Evaluator Role 
 Define the responsibilities of the evaluator: 
 ● Guide the session 
 ● Provide instructions 
 ● Observe user behavior 
 ● Record metrics and incidents 
 ● Avoid influencing user decision 
-## 4.11 Instructions for the User 
+### 4.11 Instructions for the User 
 Provide clear instructions, for example: 
 ● Perform tasks naturally as you would in a real scenario 
 ● Think aloud while interacting with the system 
 ● Report any confusion or difficulty 
 ● There are no right or wrong answers 
-## 4.12 Test Execution Results (Minimum Two Users) 
+### 4.12 Test Execution Results (Minimum Two Users) 
 You must apply the designed test to at least two (2) end users and report the results. 
 For each user, include: 
 User 1 
@@ -113,32 +113,32 @@ Tasks performed
 Metrics collected 
 Usability scores 
 Observations and issues encountered 
-## 4.13 Results Analysis 
+### 4.13 Results Analysis 
 Provide a comparative analysis of both users: 
 Common usability issues 
 Differences in performance 
 Strengths of the system 
 Critical pain points 
-## 4.14 Conclusions and Improvement Opportunities 
+### 4.14 Conclusions and Improvement Opportunities 
 Summarize: 
 Whether the system meets usability expectations 
 Key improvements to implement 
 Prioritized recommendations for future iterations 
-# 5. Project Management 
-## 5.1. Backlog 
+## 5. Project Management 
+### 5.1. Backlog 
 [Requirements in the requested structure and with acceptance criteria, updated status, tasks and 
 responsible individuals.]  
-## 5.2. Weekly Meetings 
+### 5.2. Weekly Meetings 
 [Record weekly meetings (each student should answer: What did you do last week? What are you going 
 to do this week? Are there any obstacles in the way?). Meetings with the Product Owner must be 
 recorded. Follow-up activities with project managers should be participated in and recorded]. 
-## 5.3. Retrospective 
+### 5.3. Retrospective 
 [Record Sprint Retrospective after the Sprint Review. Answer the questions: What should we continue to 
 do (best practices)? What should we start doing (process improvements)? What should we stop doing 
 (process problems and bottlenecks)?]. 
-# 6. Sprint Review 
-1. Pitch from a single team member. 
-2. Demo of functionality by members, they must be the most representative of the problem. Present the 
+## 6. Sprint Review 
+### 1. Pitch from a single team member. 
+### 2. Demo of functionality by members, they must be the most representative of the problem. Present the 
 requirements developed for this Sprint, remembering that they must be those of greatest value to the final 
 product.] 
 Note: Review is made during class time.
