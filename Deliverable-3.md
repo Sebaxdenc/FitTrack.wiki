@@ -39,12 +39,11 @@ The overall objective of this test is to evaluate whether end users can interact
 
 The test aims to measure:
 
-*How easy it is to learn how to use the system.
-*How quickly users can complete basic tasks.
-*How many errors the user makes while navigating.
-*How satisfied the user is with the overall experience.
+- How easy it is to learn how to use the system.
+- How quickly users can complete basic tasks.
+- How many errors the user makes while navigating.
+- How satisfied the user is with the overall experience.
 
-Translated with [DeepL.com](https://www.deepl.com/?utm_campaign=product&utm_source=web_translator&utm_medium=web&utm_content=copy_free_translation) (free version)
 ### 4.3 Scope of Evaluation 
 ● Functionalities / Modules to Evaluate: 
 List the main modules or features that will be tested (e.g., login, dashboard, core workflows, data 
