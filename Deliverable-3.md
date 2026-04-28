@@ -32,11 +32,19 @@ and their respective parameters.]
 The deliverable must include both the test design and the results obtained from applying the test to at least 
 two end users.] 
 ### 4.1 System Information 
-● System Name: [Project Name] 
-● Version: [e.g., MVP v1.0] 
+System Name: FitTrack
+Version: MVP v1.0
 ### 4.2 General Objective of the Test 
-Define the main purpose of the usability test. This should focus on evaluating how effectively, efficiently, 
-and satisfactorily users can interact with the system to accomplish key tasks. 
+The overall objective of this test is to evaluate whether end users can interact with FitTrack clearly, quickly, and satisfactorily to perform key tasks such as registering, logging in, viewing workouts, creating exercises, and creating workouts.
+
+The test aims to measure:
+
+*How easy it is to learn how to use the system.
+*How quickly users can complete basic tasks.
+*How many errors the user makes while navigating.
+*How satisfied the user is with the overall experience.
+
+Translated with [DeepL.com](https://www.deepl.com/?utm_campaign=product&utm_source=web_translator&utm_medium=web&utm_content=copy_free_translation) (free version)
 ### 4.3 Scope of Evaluation 
 ● Functionalities / Modules to Evaluate: 
 List the main modules or features that will be tested (e.g., login, dashboard, core workflows, data 
