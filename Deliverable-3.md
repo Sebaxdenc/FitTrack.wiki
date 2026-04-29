@@ -48,12 +48,12 @@ The test aims to measure:
 
 The following will not be evaluated in this test:
 
--The Django admin panel.
--Internal database tests.
--Advanced security.
--Performance with many users connected at the same time.
--Future external integrations.
--Features that are not yet fully implemented in the MVP.
+- The Django admin panel.
+- Internal database tests.
+- Advanced security.
+- Performance with many users connected at the same time.
+- Future external integrations.
+- Features that are not yet fully implemented in the MVP.
 
 ### 4.3 Scope of Evaluation 
 ● Functionalities / Modules to Evaluate: 
