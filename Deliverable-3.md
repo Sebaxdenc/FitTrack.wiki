@@ -150,7 +150,7 @@ responsible individuals.]
 [Record weekly meetings (each student should answer: What did you do last week? What are you going 
 to do this week? Are there any obstacles in the way?). Meetings with the Product Owner must be 
 recorded. Follow-up activities with project managers should be participated in and recorded]. 
-<img width="1916" height="1019" alt="image" src="https://github.com/user-attachments/assets/f2076017-2524-4fda-a5f7-fb68b90bee66" />
+<img width="1019" height="1019" alt="image" src="https://github.com/user-attachments/assets/f2076017-2524-4fda-a5f7-fb68b90bee66" />
 
 - **SEBASTIAN ANDRES MEDINA CABEZAS**
   - **Last week:** Successfully spearheaded the integration of advanced semantic search capabilities by leveraging the Hugging Face API for embedding generation. This implementation significantly enhances the system's capability for context-aware data processing and retrieval accuracy.
