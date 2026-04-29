@@ -182,13 +182,13 @@ recorded. Follow-up activities with project managers should be participated in a
 
 - **Jeronimo gomez alzate**
 
-- **What did you do last week?**  
+  - **What did you do last week?**  
 I made changes to the exercise creation functionality and improved the visualization of information in the application.
 
-- **What will you do this week?**  
+  - **What will you do this week?**  
 This week, I implemented an AI feature to generate or improve descriptions within the system.
 
-- **Obstacles:**  
+  - **Obstacles:**  
 The main obstacle is adjusting the AI integration with the current application flow and validating that the generated descriptions are clear, useful, and consistent with the purpose of FitTrack.
 
 ### 5.3. Retrospective 
