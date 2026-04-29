@@ -13,13 +13,13 @@ itself) what changes were made (if any).
 <img width="1091" height="461" alt="D_componentes drawio" src="https://github.com/user-attachments/assets/6afddc89-8a64-43cb-a3d3-2a1bb7e49475" />
 
 ### Component Diagram Description
-- #### USER DEVICE
+- **USER DEVICE**
 
 It represents the user’s environment (web browser or mobile application). Its purpose is to show the direct interaction between the end user and the platform.
 
 **Web/Client, External API, Django Admin:** This is the starting point for the end user. It represents the browser or application used to interact with FitTrack, whether through the web interface, by consuming the external API, or by managing the system through the Django admin panel.
 
-- #### WEB SERVER
+- **WEB SERVER**
 
 This is the server where all the web application logic runs. Its mission is to ensure the correct functioning of the system. This node hosts the main components: Web UI, API REST, and the service layer.
 
@@ -31,17 +31,17 @@ This is the server where all the web application logic runs. Its mission is to e
 
 **ORM / models.py (<<persistence>>):** This component is responsible for communication with the database. It translates system operations into queries to PostgreSQL using Django’s ORM.
 
-- #### DATA SERVER
+- **DATA SERVER**
 This is where all system information is stored and managed. This data is necessary to provide users with their workout history, routines, diet plans, and real-time statistics.
 
 **PostgreSQL (<<database>>):** This component is responsible for persisting and retrieving all system data, including users, exercises, routines, meals, and activity logs.
 
-- #### EXTERNAL SERVICE
+- **EXTERNAL SERVICE**
 It represents the external artificial intelligence system with which FitTrack communicates. Its goal is to enhance the user experience by providing suggestions based on training and nutrition data.
 
 **AI/ML Provider (<<external system>>):** This is the external AI service. It receives user data and returns personalized recommendations, generates food images, and provides exercise descriptions.
 
-#### COMPONENT RELATIONSHIPS
+**COMPONENT RELATIONSHIPS**
 Each of the mentioned components is a key and modular part of the system. This modularity makes them independent and simplifies maintenance in case of errors. Additionally, components interact through interfaces (visually represented as connectors and sockets). These interfaces clearly define what service a component provides and what another component requires to function. Each connection is essential for the correct operation of the application.
 
 
