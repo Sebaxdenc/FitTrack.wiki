@@ -33,18 +33,21 @@ This is the server where all the web application logic runs. Its mission is to e
 
 
 - **DATA SERVER**
+
 This is where all system information is stored and managed. This data is necessary to provide users with their workout history, routines, diet plans, and real-time statistics.
 
 **PostgreSQL (<<database>>):** This component is responsible for persisting and retrieving all system data, including users, exercises, routines, meals, and activity logs.
 
 
 - **EXTERNAL SERVICE**
+
 It represents the external artificial intelligence system with which FitTrack communicates. Its goal is to enhance the user experience by providing suggestions based on training and nutrition data.
 
 **AI/ML Provider (<<external system>>):** This is the external AI service. It receives user data and returns personalized recommendations, generates food images, and provides exercise descriptions.
 
 
 **COMPONENT RELATIONSHIPS**
+
 Each of the mentioned components is a key and modular part of the system. This modularity makes them independent and simplifies maintenance in case of errors. Additionally, components interact through interfaces (visually represented as connectors and sockets). These interfaces clearly define what service a component provides and what another component requires to function. Each connection is essential for the correct operation of the application.
 
 
