@@ -196,10 +196,32 @@ The main obstacle is adjusting the AI integration with the current application f
   - **This week:** I will focus on improving the visualization of the food sections, including implementing interactive animations such as auto-collapsing previously opened sections when a new one is selected. Additionally, I will refine the home interface, specifically the diet-related components, to enhance usability and overall user experience.
   - **Blockers:** The main challenge was understanding how to properly integrate AI into the application. I initially attempted to use OpenAI, but encountered limitations for image generation, which led to multiple implementation failures. This required a shift to Google Gemini, which better aligned with the project’s needs.
 
-### 5.3. Retrospective 
-[Record Sprint Retrospective after the Sprint Review. Answer the questions: What should we continue to 
-do (best practices)? What should we start doing (process improvements)? What should we stop doing 
-(process problems and bottlenecks)?]. 
+### 5.3.
+
+## Sprint Retrospective
+- **What should we continue to do?**
+  - Continue working with clear user stories.
+  - Keep using GitHub Issues to organize tasks.
+  - Keep commits descriptive.
+  - Continue dividing the work into modules: routines, meals, exercises, profile, and dashboard.
+  - Continue holding follow-up meetings to review progress and roadblocks.
+
+- **What should we start doing?**
+  - Start closing issues when a feature is finished.
+  - Add more visual evidence of the MVP’s progress.
+  - Conduct user testing before final delivery.
+  - Better document each technical decision.
+  - Use GitHub labels such as frontend, backend, documentation, bug, and enhancement.
+  - Add acceptance criteria to all user stories.
+
+- **What should we stop doing?**
+  - Stop creating very general tasks without a clear owner.
+  - Avoid leaving features without an updated status.
+  - Do not make commits with non-descriptive messages.
+  - Do not wait until the end to test integration between modules.
+  - Avoid working on separate branches without frequent integration.
+
+
 ## 6. Sprint Review 
 ### 1. Pitch from a single team member. 
 ### 2. Demo of functionality by members, they must be the most representative of the problem. Present the 
