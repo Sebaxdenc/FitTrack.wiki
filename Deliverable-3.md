@@ -34,8 +34,8 @@ and their respective parameters.]
 The deliverable must include both the test design and the results obtained from applying the test to at least 
 two end users.] 
 ### 4.1 System Information 
-System Name: FitTrack
-Version: MVP v1.0
+-System Name: FitTrack
+-Version: MVP v1.0
 ### 4.2 General Objective of the Test 
 The overall objective of this test is to evaluate whether end users can interact with FitTrack clearly, quickly, and satisfactorily to perform key tasks such as registering, logging in, viewing workouts, creating exercises, and creating workouts.
 
@@ -45,6 +45,15 @@ The test aims to measure:
 - How quickly users can complete basic tasks.
 - How many errors the user makes while navigating.
 - How satisfied the user is with the overall experience.
+
+The following will not be evaluated in this test:
+
+-The Django admin panel.
+-Internal database tests.
+-Advanced security.
+-Performance with many users connected at the same time.
+-Future external integrations.
+-Features that are not yet fully implemented in the MVP.
 
 ### 4.3 Scope of Evaluation 
 ● Functionalities / Modules to Evaluate: 
