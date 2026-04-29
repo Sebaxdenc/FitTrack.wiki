@@ -11,3 +11,7 @@
 ## Vision board
 
 ![dominio](https://github.com/Sebaxdenc/FitTrack/blob/main/imgs/vision%20board.png)
+
+
+## Diagrama de componentes 
+<img width="1091" height="461" alt="D_componentes drawio" src="https://github.com/user-attachments/assets/7781e729-e806-4655-a02b-8fd10c412bad" />
