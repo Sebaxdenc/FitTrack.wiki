@@ -145,7 +145,30 @@ Prioritized recommendations for future iterations
 ## 5. Project Management 
 ### 5.1. Backlog 
 [Requirements in the requested structure and with acceptance criteria, updated status, tasks and 
-responsible individuals.]  
+responsible individuals.] 
+
+## 5.1 Backlog
+
+| ID | Historia de usuario / Tarea | Estado | Avance | Observaciones |
+|---|---|---|---|---|
+| FitTrack #3 | Filtrar ejercicios por tipo y parte del cuerpo y alimentos por valores nutricionales y otros | Tasks | Pendiente | Funcionalidad planeada para mejorar la búsqueda de ejercicios y alimentos. |
+| FitTrack #5 | Control de alimentación diaria y gasto energético | Tasks | Pendiente | Permite al usuario registrar alimentación y gasto calórico diario. |
+| FitTrack #7 | Ver dietas y rutinas de otros usuarios | Tasks | 20% | Se encuentra parcialmente avanzado. |
+| FitTrack #8 | Ranking de ejercicios y comidas mejor valorados | Tasks | Pendiente | Funcionalidad pensada para recomendar contenido mejor calificado. |
+| FitTrack #16 | Ver los detalles completos de un plan publicado | Tasks | Pendiente | Permite revisar el contenido completo de rutinas o dietas públicas. |
+| FitTrack #17 | Clonar o guardar el plan | Tasks | Pendiente | Permite guardar planes de otros usuarios en el perfil propio. |
+| FitTrack #1 | Perfil de usuario | No Ready | 66% | Funcionalidad en preparación, aún no lista para desarrollo completo. |
+| FitTrack #4 | Comidas predeterminadas con calorías | No Ready | Pendiente | Falta preparar completamente la historia o detalles técnicos. |
+| FitTrack #24 | Cambiar la paleta de colores | No Ready | Pendiente | Mejora visual pendiente de definición. |
+| FitTrack #15 | Carga exitosa del feed de la comunidad | In progress | En desarrollo | Se está trabajando en mostrar rutinas y dietas públicas. |
+| FitTrack #6 | HU-12 Seguimiento y estadísticas del usuario | In review | En revisión | Funcionalidad en revisión antes de marcarla como terminada. |
+| FitTrack #10 | Crear el modelo de usuario en la base de datos | Done | 100% | Modelo de usuario completado. |
+| FitTrack #19 | Crear perfil | Done | Completado | El sistema crea o maneja el perfil del usuario. |
+| FitTrack #21 | Relación usuario-dietas o comidas | Done | Completado | Las dietas o comidas quedan asociadas al usuario. |
+| FitTrack #20 | Relación usuario-ejercicios | Done | Completado | Los ejercicios quedan asociados al usuario que los crea. |
+| FitTrack #2 | Rutinas de ejercicios | Done | Completado | Funcionalidad principal de rutinas marcada como terminada. |
+| FitTrack #9 | Crear modelo de datos de rutinas y comidas base de datos | Done | Completado | Modelos base de datos creados. |
+| FitTrack #11 | HU-11 Crear la landing page con acceso a la página de login | Done | Completado | Landing page y acceso a login completados. | 
 ### 5.2. Weekly Meetings 
 [Record weekly meetings (each student should answer: What did you do last week? What are you going 
 to do this week? Are there any obstacles in the way?). Meetings with the Product Owner must be 
