@@ -180,6 +180,17 @@ recorded. Follow-up activities with project managers should be participated in a
   - **This week:** Pivoting towards comprehensive code consolidation and architectural standardization. My focus is on reviewing and refactoring contributions from all team members to ensure a cohesive, scalable, and high-quality codebase.
   - **Blockers:** Currently navigating significant bandwidth constraints due to an intensive workload of concurrent academic assignments and project deadlines, which has limited the available time for deep-focus development tasks.
 
+- **Jeronimo gomez alzate**
+
+- **What did you do last week?**  
+I made changes to the exercise creation functionality and improved the visualization of information in the application.
+
+- **What will you do this week?**  
+This week, I implemented an AI feature to generate or improve descriptions within the system.
+
+- **Obstacles:**  
+The main obstacle is adjusting the AI integration with the current application flow and validating that the generated descriptions are clear, useful, and consistent with the purpose of FitTrack.
+
 ### 5.3. Retrospective 
 [Record Sprint Retrospective after the Sprint Review. Answer the questions: What should we continue to 
 do (best practices)? What should we start doing (process improvements)? What should we stop doing 
