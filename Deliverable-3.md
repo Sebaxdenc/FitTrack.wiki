@@ -1,5 +1,5 @@
 
-## Video: https://drive.google.com/file/d/1YL3QFdJC3x_szSsExSeyIY3DO1um4dyu/view?usp=sharing
+## Video taller 3: https://drive.google.com/file/d/1YL3QFdJC3x_szSsExSeyIY3DO1um4dyu/view?usp=sharing
 ## 1. Architecture & Data 
 ### 1.1. Deployment Diagram 
 [Improve your Deployment Diagram by considering the requirements of this sprint. This diagram 
