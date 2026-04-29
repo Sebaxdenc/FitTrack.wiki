@@ -141,6 +141,12 @@ responsible individuals.]
 [Record weekly meetings (each student should answer: What did you do last week? What are you going 
 to do this week? Are there any obstacles in the way?). Meetings with the Product Owner must be 
 recorded. Follow-up activities with project managers should be participated in and recorded]. 
+
+- **SEBASTIAN ANDRES MEDINA CABEZAS**
+  - **Last week:** Successfully spearheaded the integration of advanced semantic search capabilities by leveraging the Hugging Face API for embedding generation. This implementation significantly enhances the system's capability for context-aware data processing and retrieval accuracy.
+  - **This week:** Pivoting towards comprehensive code consolidation and architectural standardization. My focus is on reviewing and refactoring contributions from all team members to ensure a cohesive, scalable, and high-quality codebase.
+  - **Blockers:** Currently navigating significant bandwidth constraints due to an intensive workload of concurrent academic assignments and project deadlines, which has limited the available time for deep-focus development tasks.
+
 ### 5.3. Retrospective 
 [Record Sprint Retrospective after the Sprint Review. Answer the questions: What should we continue to 
 do (best practices)? What should we start doing (process improvements)? What should we stop doing 
