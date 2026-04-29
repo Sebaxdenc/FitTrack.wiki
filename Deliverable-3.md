@@ -191,6 +191,11 @@ This week, I implemented an AI feature to generate or improve descriptions withi
   - **Obstacles:**  
 The main obstacle is adjusting the AI integration with the current application flow and validating that the generated descriptions are clear, useful, and consistent with the purpose of FitTrack.
 
+- **HELLEN YANES DORIA**
+  - **Last week:** I successfully integrated FitTrack with the Google Gemini API to enable image generation within the diet view. This enhancement improves the visual experience and adds dynamic content to the diet section.
+  - **This week:** I will focus on improving the visualization of the food sections, including implementing interactive animations such as auto-collapsing previously opened sections when a new one is selected. Additionally, I will refine the home interface, specifically the diet-related components, to enhance usability and overall user experience.
+  - **Blockers:** The main challenge was understanding how to properly integrate AI into the application. I initially attempted to use OpenAI, but encountered limitations for image generation, which led to multiple implementation failures. This required a shift to Google Gemini, which better aligned with the project’s needs.
+
 ### 5.3. Retrospective 
 [Record Sprint Retrospective after the Sprint Review. Answer the questions: What should we continue to 
 do (best practices)? What should we start doing (process improvements)? What should we stop doing 
