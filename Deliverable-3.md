@@ -8,8 +8,15 @@ achieve the necessary functionality. Use draw.io, GenMyModel (or similar), ensur
 the graphical notation standards of UML. For each node, detail the technologies to be used, including 
 names and, if applicable, versions of those technologies. Indicate explicitly (with text or in the diagram 
 itself) what changes were made (if any). 
+
 ### 1.2. Component Diagram  
 <img width="1091" height="461" alt="D_componentes drawio" src="https://github.com/user-attachments/assets/6afddc89-8a64-43cb-a3d3-2a1bb7e49475" />
+
+### Component Diagram Description
+**User Device**
+It represents the user’s environment (web browser or mobile application). Its purpose is to show the direct interaction between the end user and the platform.
+**Web/Client, External API, Django Admin:** This is the starting point for the end user. It represents the browser or application used to interact with FitTrack, whether through the web interface, by consuming the external API, or by managing the system through the Django admin panel.
+
 
 ### 1.3. Data Model 
 [Improve your Relational Database Model (RDS). This diagram should be designed using 
