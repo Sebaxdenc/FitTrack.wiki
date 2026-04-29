@@ -9,11 +9,8 @@ the graphical notation standards of UML. For each node, detail the technologies 
 names and, if applicable, versions of those technologies. Indicate explicitly (with text or in the diagram 
 itself) what changes were made (if any). 
 ### 1.2. Component Diagram  
-[Improve your Component Diagram by considering the requirements of this sprint. This diagram depicts 
-the software modules and their dependency relationships. Enhance the diagram by including a general 
-architectural overview and providing descriptions for each module. Develop this diagram using draw.io, 
-GenMyModel (or similar) while adhering to the graphical notation rules of UML. Indicate explicitly (with 
-text or in the diagram itself) what changes were made (if any). 
+<img width="1091" height="461" alt="D_componentes drawio" src="https://github.com/user-attachments/assets/6afddc89-8a64-43cb-a3d3-2a1bb7e49475" />
+
 ### 1.3. Data Model 
 [Improve your Relational Database Model (RDS). This diagram should be designed using 
 GenMyModel and adhere to the graphical notation rules for RDSs. Indicate explicitly (with text or in 
