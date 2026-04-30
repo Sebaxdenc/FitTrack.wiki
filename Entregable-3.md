@@ -2,6 +2,10 @@
 ## Video taller 3: https://drive.google.com/file/d/1YL3QFdJC3x_szSsExSeyIY3DO1um4dyu/view?usp=sharing
 ## 1. Architecture & Data 
 ### 1.1. Deployment Diagram 
+<img width="1041" height="601" alt="Arquitectura" src="https://github.com/user-attachments/assets/a42ef63e-36a2-4184-bde9-481bd797c0b7" />
+
+
+
 [Improve your Deployment Diagram by considering the requirements of this sprint. This diagram 
 illustrates the integration of various system elements, including software, hardware, and networks, to 
 achieve the necessary functionality. Use draw.io, GenMyModel (or similar), ensuring strict adherence to 
