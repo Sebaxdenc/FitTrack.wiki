@@ -70,123 +70,217 @@ In the requirements.txt file, list all required libraries that need to be instal
 program  
 In the README file, include instructions for running the program, along with any necessary commands 
 and their respective parameters.] 
-## 4. Usability & User Experience Acceptance Test 
-[Design and execution of an acceptance test to evaluate the usability and user experience of the system. 
-The deliverable must include both the test design and the results obtained from applying the test to at least 
-two end users.] 
-### 4.1 System Information 
--System Name: FitTrack
--Version: MVP v1.0
-### 4.2 General Objective of the Test 
-The overall objective of this test is to evaluate whether end users can interact with FitTrack clearly, quickly, and satisfactorily to perform key tasks such as registering, logging in, viewing workouts, creating exercises, and creating workouts.
+# 4. Usability & User Experience Acceptance Test
 
-The test aims to measure:
+## 4.1 General Objective of the Test
 
-- How easy it is to learn how to use the system.
-- How quickly users can complete basic tasks.
-- How many errors the user makes while navigating.
-- How satisfied the user is with the overall experience.
+The main objective of this test is to identify the current needs of users and evaluate whether the current version of FitTrack (MVP v1.0) meets those needs.
 
-The following will not be evaluated in this test:
+Specifically, the test aims to evaluate:
 
-- The Django admin panel.
-- Internal database tests.
-- Advanced security.
-- Performance with many users connected at the same time.
-- Future external integrations.
-- Features that are not yet fully implemented in the MVP.
+- The ease and efficiency with which users can create their profile and provide the required information.
+- The errors encountered during interaction, especially those not detected by developers.
+- The level of connection and familiarity users feel with the application, ensuring a comfortable and non-tedious experience.
 
-### 4.3 Scope of Evaluation 
-● Functionalities / Modules to Evaluate: 
-List the main modules or features that will be tested (e.g., login, dashboard, core workflows, data 
-entry, navigation). 
-● Out of Scope Functionalities: 
-Clearly specify which parts of the system will NOT be evaluated in this test (e.g., admin panel, 
-future features, external integrations).
-### 4.4 Input and Output Criteria 
-● Input Criteria: 
-Define the data, conditions, or prerequisites required to execute the test (e.g., test accounts, 
-predefined tasks, devices used, internet connection). 
-● Output Criteria: 
-Define the expected outcomes (e.g., successful task completion, time thresholds, user satisfaction 
-levels, error rates). 
-### 4.5 User Profile Definition 
-● Type of User to Evaluate: 
-Define the target user (e.g., end-user, administrator, guest). 
-● Relevant User Characteristics: 
-Age range 
-Technical skills level 
-Experience with similar systems 
-Context of use (mobile, desktop, environment) 
-### 4.6 Success Metrics 
-Define measurable criteria to determine whether the system meets usability expectations. Examples: 
-● Task completion rate (%) 
-● Time on task (seconds/minutes) 
-● Error rate 
-● User satisfaction score 
-### 4.7 Usability Indicators 
-Include indicators such as: 
-● Learnability 
-● Efficiency 
-● Error prevention and recovery 
-● Memorability 
-● User satisfaction 
-### 4.8 Scales and Instruments 
-Specify the tools used to measure usability, for example: 
-● Likert scale (1–5) for satisfaction 
-● System Usability Scale (SUS) 
-● Custom questionnaire 
-● Observation checklist 
-### 4.9 Test Procedure Description 
-Describe step-by-step how the test will be conducted: 
-1. Introduction and briefing to the user 
-2. Explanation of tasks 
-3. Execution of tasks by the user 
-4. Observation and data collection 
-5. Post-test questionnaire/interview 
-### 4.10 Evaluator Role 
-Define the responsibilities of the evaluator: 
-● Guide the session 
-● Provide instructions 
-● Observe user behavior 
-● Record metrics and incidents 
-● Avoid influencing user decision 
-### 4.11 Instructions for the User 
-Provide clear instructions, for example: 
-● Perform tasks naturally as you would in a real scenario 
-● Think aloud while interacting with the system 
-● Report any confusion or difficulty 
-● There are no right or wrong answers 
-### 4.12 Test Execution Results (Minimum Two Users) 
-You must apply the designed test to at least two (2) end users and report the results. 
-For each user, include: 
-User 1 
-Profile description 
-Tasks performed 
-Metrics collected (time, errors, completion rate) 
-Usability scores (e.g., SUS or Likert) 
-Observations and issues encountered 
-User 2 
-Profile description 
-Tasks performed 
-Metrics collected 
-Usability scores 
-Observations and issues encountered 
-### 4.13 Results Analysis 
-Provide a comparative analysis of both users: 
-Common usability issues 
-Differences in performance 
-Strengths of the system 
-Critical pain points 
-### 4.14 Conclusions and Improvement Opportunities 
-Summarize: 
-Whether the system meets usability expectations 
-Key improvements to implement 
-Prioritized recommendations for future iterations 
-## 5. Project Management 
-### 5.1. Backlog 
-[Requirements in the requested structure and with acceptance criteria, updated status, tasks and 
-responsible individuals.] 
+---
+
+## 4.2 Scope of Evaluation
+
+The evaluation focuses mainly on the frontend usability and user experience.
+
+### Functionalities Evaluated:
+- User registration and login
+- Exercise creation
+- Routine creation
+- Food creation
+- Social section (public routines visibility)
+
+### Out of Scope:
+- Backend internal validation
+- Advanced security features
+- Features not fully implemented in the MVP
+
+---
+
+## 4.3 Input and Output Criteria
+
+### Input Criteria:
+- User account creation (time is measured)
+- PC device
+- Internet connection
+- Access to the web application
+- Predefined test users for statistics features
+
+### Output Criteria:
+- Tasks completed without assistance
+- Clear understanding of workflows
+- Account creation time between 1:00 and 1:30 minutes
+- Minimal confusion during interaction
+- Correct frontend-backend communication
+
+---
+
+## 4.4 User Profile Definition
+
+### General Characteristics:
+- Age: 18–25 years
+- Background: Systems Engineering students
+- Technical level: Medium–High
+- Device: PC
+- Gym experience: Mixed (some experienced, some not)
+
+### Users:
+
+- Users 1 & 2: 19–20 years | ~1:20 min account creation  
+- Users 3 & 4: 18–19 years | ~1:00 min  
+- User 5: 18 years | ~1:22 min  
+- Users 6 & 7: 19–20 years | ~2:00 min  
+
+---
+
+## 4.5 Success Metrics
+
+- Task completion rate
+- Time per task
+- Error rate
+- User satisfaction
+
+---
+
+## 4.6 Test Execution Results
+
+### Users 1 & 2
+- Successful account creation
+- Confusion in routine creation (incorrect workflow)
+- Repeated processes required
+- High satisfaction
+- Suggested new features
+
+### Users 3 & 4
+- Successful account creation
+- Similar issues with routines and exercises
+- Confusion due to UI clarity and lack of exercise knowledge
+- Positive feedback on design and colors
+
+### User 5
+- Issues with password strength requirements
+- Problems with routines and exercises
+- High satisfaction
+- Suggested clearer password rules
+
+### Users 6 & 7
+- Same issues as previous users
+- High satisfaction
+- Suggested checklist calendar feature
+
+---
+
+## 4.7 Usability Indicators
+
+- Users identified errors easily
+- Improvements needed in clarity and guidance
+
+Planned improvements:
+- Better frontend-backend integration
+- Clear workflows
+- Improved routine and exercise creation steps
+- Better food categorization
+
+---
+
+## 4.8 Scales and Instruments
+
+- Star rating system for satisfaction
+- Suggestion box for feedback
+
+---
+
+## 4.9 Test Procedure
+
+1. Introduction to FitTrack and objectives
+2. Explanation of tasks:
+   - Create account
+   - Create exercise
+   - Create routine
+   - Create food
+   - Review social section
+3. Task execution
+4. Observation and data collection
+5. Feedback collection
+
+---
+
+## 4.10 Evaluator Role
+
+Two evaluators participated:
+
+- One recorded time and observations
+- One guided the user
+
+Minimal intervention was applied when necessary.
+
+---
+
+## 4.11 User Instructions
+
+- Perform tasks naturally
+- Think aloud while interacting
+- Report confusion or issues
+- There are no right or wrong answers
+
+---
+
+## 4.12 Task Results
+
+### Users 1 & 2
+- Account creation: ✅  
+- Routine creation: ❌  
+- Exercise creation: ✅  
+- Food creation: ❌  
+- Social section: ✅  
+
+### Users 3 & 4
+- Account creation: ✅  
+- Routine creation: ❌  
+- Exercise creation: ✅  
+- Food creation: ⚠️  
+- Social section: ✅  
+
+### Users 5, 6 & 7
+- Account creation: ⚠️  
+- Routine creation: ❌  
+- Exercise creation: ✅  
+- Food creation: ❌  
+- Social section: ✅  
+
+---
+
+## 4.13 Results Analysis
+
+Main issues identified:
+
+- Lack of UI clarity
+- Incorrect workflow order
+- Missing or unclear inputs
+- Lack of user guidance
+
+Despite this, most tasks were completed successfully.
+
+---
+
+## 4.14 Conclusions and Improvements
+
+The system meets basic usability expectations but requires improvements.
+
+### Key Improvements:
+- Improve UI clarity
+- Provide better guidance
+- Improve password requirement communication
+
+### Future Features:
+- Checkable calendar for gym tracking
+- Workout timer
+- Improved routine tracking
 
 ## 5.1 Backlog
 
