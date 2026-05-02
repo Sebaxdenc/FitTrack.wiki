@@ -56,9 +56,8 @@ Each of the mentioned components is a key and modular part of the system. This m
 
 
 ### 1.3. Data Model 
-[Improve your Relational Database Model (RDS). This diagram should be designed using 
-GenMyModel and adhere to the graphical notation rules for RDSs. Indicate explicitly (with text or in 
-the diagram itself) what changes were made (if any).
+<img width="2880" height="2510" alt="fitness_erd_v2" src="https://github.com/user-attachments/assets/19dca6e2-7d79-43db-8641-75fc565d3fdd" />
+
 ## 2. Corporate Image 
 [Present the elements that determine the identity of your brand (project). Submit the Logo (it can be an 
 isotype, logotype, logo, etc.), the Slogan, and the color palette. Add screenshots of the main interfaces of 
