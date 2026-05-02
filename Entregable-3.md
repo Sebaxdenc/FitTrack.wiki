@@ -56,6 +56,8 @@ Each of the mentioned components is a key and modular part of the system. This m
 
 
 ### 1.3. Data Model 
+Abre el diagrama en otra pestaña para verlo mejor
+
 <img width="2880" height="2510" alt="fitness_erd_v2" src="https://github.com/user-attachments/assets/19dca6e2-7d79-43db-8641-75fc565d3fdd" />
 
 ## 2. Corporate Image 
