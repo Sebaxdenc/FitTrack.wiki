@@ -89,12 +89,6 @@ The requirements are:
 
 <img width="1051" height="878" alt="imagen" src="https://github.com/user-attachments/assets/865c7594-72a8-4866-86b3-1d8c93c01df6" />
 
-[Update the GitHub repository with commits from each team member. Ensure that each commit includes 
-descriptive and clear comments. 
-In the requirements.txt file, list all required libraries that need to be installed before executing the 
-program  
-In the README file, include instructions for running the program, along with any necessary commands 
-and their respective parameters.] 
 # 4. Usability & User Experience Acceptance Test
 
 ## 4.1 General Objective of the Test
