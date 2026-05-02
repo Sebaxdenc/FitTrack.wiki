@@ -340,6 +340,18 @@ The main obstacle is adjusting the AI integration with the current application f
   - **This week:** I will focus on improving the visualization of the food sections, including implementing interactive animations such as auto-collapsing previously opened sections when a new one is selected. Additionally, I will refine the home interface, specifically the diet-related components, to enhance usability and overall user experience.
   - **Blockers:** The main challenge was understanding how to properly integrate AI into the application. I initially attempted to use OpenAI, but encountered limitations for image generation, which led to multiple implementation failures. This required a shift to Google Gemini, which better aligned with the project’s needs.
 
+- **Samuel Madrid Ossa**
+
+  - **What did you do last week?**  
+    I added an AI-based recommendation feature that uses the user's statistics from the last 7 days.
+
+  - **What will you do this week?**  
+    This week I have been coordinating the team to prepare for deployment.
+
+  - **Obstacles:**  
+    The main obstacle has been the limited availability of time, both mine and the team's, as well as the difficulty of finding a good free AI API.
+
+
 ### 5.3.
 
 ## Sprint Retrospective
