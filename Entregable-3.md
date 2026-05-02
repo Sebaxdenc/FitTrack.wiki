@@ -73,6 +73,21 @@ Abre el diagrama en otra pestaña para verlo mejor
 isotype, logotype, logo, etc.), the Slogan, and the color palette. Add screenshots of the main interfaces of 
 the product in which it is evident that the elements of your brand identity are already integrated]. 
 ## 3. Repository 
+<img width="711" height="598" alt="imagen" src="https://github.com/user-attachments/assets/5eed64cf-a68f-4926-8174-7bf7170e55e1" />
+The requirements are:
+Django==5.2.6
+djangorestframework==3.15.2
+psycopg[binary]==3.2.12
+gunicorn==23.0.0
+Pillow==11.3.0
+whitenoise
+faker
+openai>=1.0.0
+python-dotenv>=1.0.0
+requests
+
+<img width="1051" height="878" alt="imagen" src="https://github.com/user-attachments/assets/865c7594-72a8-4866-86b3-1d8c93c01df6" />
+
 [Update the GitHub repository with commits from each team member. Ensure that each commit includes 
 descriptive and clear comments. 
 In the requirements.txt file, list all required libraries that need to be installed before executing the 
