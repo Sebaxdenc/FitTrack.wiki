@@ -1,7 +1,6 @@
 ## Diagrama de modelo
 
-<img width="2148" height="1000" alt="DiagramaDominio4" src="https://github.com/user-attachments/assets/8a15a9e4-8f86-42dd-af51-0113355e0e66" />
-
+<img width="2880" height="2510" alt="fitness_erd_v2" src="https://github.com/user-attachments/assets/8a87f588-52cf-4cbd-be20-7ce6d5b135b8" />
 
 ## Diagrama de despliegue
 
