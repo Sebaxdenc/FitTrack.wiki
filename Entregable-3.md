@@ -5,13 +5,21 @@
 <img width="1041" height="601" alt="Arquitectura" src="https://github.com/user-attachments/assets/a42ef63e-36a2-4184-bde9-481bd797c0b7" />
 
 
+The new diagram represents a clear architectural improvement over the previous version in several key aspects.
 
-[Improve your Deployment Diagram by considering the requirements of this sprint. This diagram 
-illustrates the integration of various system elements, including software, hardware, and networks, to 
-achieve the necessary functionality. Use draw.io, GenMyModel (or similar), ensuring strict adherence to 
-the graphical notation standards of UML. For each node, detail the technologies to be used, including 
-names and, if applicable, versions of those technologies. Indicate explicitly (with text or in the diagram 
-itself) what changes were made (if any). 
+First, the updated design introduces a more explicit infrastructure perspective by modeling the system using deployment concepts such as nodes and execution environments. Instead of showing only logical components like Nginx, Django, and PostgreSQL containers, the new diagram places them within a structured environment that includes an EC2 instance running Ubuntu Server. This makes the deployment context much clearer and closer to a real production setup.
+
+Second, the new version separates concerns more cleanly. The client side is explicitly represented as a personal computer or mobile device running a web browser, while the server side is encapsulated within the EC2 node. This distinction improves readability and helps understand where each part of the system actually runs.
+
+Another important improvement is the abstraction level. The previous diagram focused heavily on container-level details such as Nginx reverse proxy, Gunicorn, Redis, and PostgreSQL. While useful, that level of detail can be too implementation-specific. The new diagram abstracts those details into a “Web Server: Django/Nginx” component inside a Docker container, making the architecture easier to understand at a higher level without losing essential information.
+
+Additionally, the communication between client and server is now explicitly defined using HTTP over TCP port 80. This makes network interactions clearer compared to the previous diagram, where communication was implied but not formally described.
+
+The database layer is also better contextualized. Instead of showing PostgreSQL as just another container, it is now represented as part of an RDS execution environment. This reflects a more realistic cloud architecture, where the database is managed separately from the application container and highlights a move toward managed services.
+
+Finally, the new diagram improves modularity and scalability understanding. By organizing components into nodes, execution environments, and containers, it becomes easier to reason about how the system could scale, be deployed, or be modified in the future.
+
+In summary, the new diagram shifts from a component-level view to a more structured deployment-oriented architecture, improving clarity, realism, and maintainability.
 
 ### 1.2. Component Diagram  
 <img width="1091" height="461" alt="D_componentes drawio" src="https://github.com/user-attachments/assets/6afddc89-8a64-43cb-a3d3-2a1bb7e49475" />
