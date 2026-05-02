@@ -1,5 +1,5 @@
 ## Diagrama de modelo
-
+<p>Abre el diagrama en otra pestaña para verlo mejor</p>
 <img width="2880" height="2510" alt="fitness_erd_v2" src="https://github.com/user-attachments/assets/8a87f588-52cf-4cbd-be20-7ce6d5b135b8" />
 
 ## Diagrama de despliegue
