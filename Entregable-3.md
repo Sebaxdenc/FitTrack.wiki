@@ -69,9 +69,24 @@ Abre el diagrama en otra pestaña para verlo mejor
 <img width="2880" height="2510" alt="fitness_erd_v2" src="https://github.com/user-attachments/assets/19dca6e2-7d79-43db-8641-75fc565d3fdd" />
 
 ## 2. Corporate Image 
+<img width="1500" height="700" alt="Screenshot 2026-05-02 at 20-04-04 FITtrack Home" src="https://github.com/user-attachments/assets/652d2528-325d-4b8b-9f89-fdf7d644d0dc" />
+<img width="1500" height="700" alt="Screenshot 2026-05-02 at 20-04-10 FITtrack Dieta" src="https://github.com/user-attachments/assets/19f78447-0d51-4351-9c8c-5e0c0ed967bf" />
+<img width="1500" height="700" alt="Screenshot 2026-05-02 at 20-04-14 FITtrack Rutinas" src="https://github.com/user-attachments/assets/d032b7de-c9ea-48c0-94e3-6ddb484524ea" />
+<img width="1500" height="700" alt="Screenshot 2026-05-02 at 20-04-17 FITtrack Social" src="https://github.com/user-attachments/assets/3e847de4-5ba7-455d-b913-85329c013179" />
+<img width="1500" height="700" alt="Screenshot 2026-05-02 at 20-12-21 FITtrack Dashboard" src="https://github.com/user-attachments/assets/bae33da6-807c-490c-811b-a941daade4b7" />
+
+
+
+
 [Present the elements that determine the identity of your brand (project). Submit the Logo (it can be an 
 isotype, logotype, logo, etc.), the Slogan, and the color palette. Add screenshots of the main interfaces of 
 the product in which it is evident that the elements of your brand identity are already integrated]. 
+
+
+
+
+
+
 ## 3. Repository 
 <img width="711" height="598" alt="imagen" src="https://github.com/user-attachments/assets/5eed64cf-a68f-4926-8174-7bf7170e55e1" />
 
